@@ -165,7 +165,7 @@ dependency_overrides:
       path: packages/path_provider/path_provider_ohos
   permission_handler_ohos:
     git:
-      url: https://gitee.com/openharmony-sig/flutter_permission_handler.git
+      url: https://gitcode.com/CPF-Flutter/flutter_permission_handler.git
       ref: 1e7c80f0720aff742d9f1e08017e1753bcad76ef
       path: permission_handler_ohos
   share_plus_platform_interface:
