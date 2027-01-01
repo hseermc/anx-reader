@@ -1478,7 +1478,7 @@ packages:
       path: permission_handler
       ref: "453788b37d0ac41b5f8ed77ffcf1732c4849a883"
       resolved-ref: "453788b37d0ac41b5f8ed77ffcf1732c4849a883"
-      url: "https://gitcode.com/openharmony-sig/flutter_permission_handler"
+      url: "https://gitcode.com/openharmony-sig/flutter_permission_handler.git"
     source: git
     version: "10.4.3"
   permission_handler_android:
